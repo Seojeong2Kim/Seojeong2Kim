@@ -1,12 +1,12 @@
 # Seojeong Kim (Jennifer) · 김서정
 
-**Aspiring data analyst** focused on **automotive · battery · autonomous-driving** domains.  
-자동차·배터리·자율주행 데이터 분석을 목표로 준비 중입니다.
+**Aspiring data analyst** focused on **automotive · battery · rehabilitation robotics** domains.  
+자동차·배터리·재활로봇 분야 데이터 분석을 목표로 포트폴리오를 구축하고 있습니다.
 
-Currently: **Overseas Sales @ Coros Battery** (Suwon) · Founder of **[Rose Morning](https://rose-morning-8c171.web.app)**  
-현재: Coros Battery 해외영업 · Rose Morning 창업/운영
+Founder of **[Rose Morning](https://rose-morning-8c171.web.app)** · Former **Overseas Sales @ Coros Battery** (Oct–Nov 2026)  
+Rose Morning 창업/운영 · 전 Coros Battery 해외영업 (2026.10–11)
 
-[LinkedIn](https://www.linkedin.com/in/seojeong-kim-0b991b2a4) · [Rose Morning](https://rose-morning-8c171.web.app) · [YouTube · Daily Jennie](https://www.youtube.com/@Seojeoong-2)
+[LinkedIn](https://www.linkedin.com/in/seojeong-kim-0b991b2a4) · [GitHub](https://github.com/Seojeong2Kim) · [Rose Morning](https://rose-morning-8c171.web.app) · [YouTube · Daily Jennie](https://www.youtube.com/@Seojeoong-2)
 
 ---
 
@@ -18,26 +18,40 @@ Hannam University graduate (Feb 2026) in **English Language & Literature**, with
 Selected as **1 of 2 Hannam students** for the **UC San Diego Qualcomm Institute AI** program (Jan–Feb 2024).  
 한남대에서 2명 선발된 UCSD Qualcomm Institute AI 프로그램 이수.
 
-Building on battery-industry exposure and AI learning-product experience, I’m pivoting toward **data analytics**.  
-배터리 산업 경험과 AI 학습 제품 경험을 바탕으로 데이터 분석으로 확장 중입니다.
+Building on battery-industry exposure and AI learning-product experience, I build **Python machine-learning & Tableau Public data-analysis projects**.  
+배터리 산업 경험과 AI 학습 제품 경험을 바탕으로 Python 머신러닝 및 Tableau Public 데이터 분석 프로젝트를 진행하고 있습니다.
 
 ---
 
 ## Experience · 경력
-
-### Overseas Sales · Coros Battery (Suwon)
-**Oct 2026 – Present**  
-International sales at a battery manufacturer — purchase orders, freight, logistics, and English communication with global clients.  
-배터리 제조사 해외영업: 오더·운임·물류 조율 및 글로벌 고객 영어 커뮤니케이션.
 
 ### Founder · Rose Morning *(side)*
 **Oct 2026 – Present** · [Website](https://rose-morning-8c171.web.app)  
 AI-enabled English learning brand: website, curriculum, metaverse/3D learning spaces, SEO registration, ChannelTalk support.  
 AI 기반 영어 학습 브랜드: 웹·커리큘럼·메타버스/3D 학습 공간·SEO·고객 상담 구축.
 
+### Overseas Sales · Coros Battery (Suwon)
+**Oct 2026 – Nov 2026**  
+International sales at a battery manufacturer — purchase orders, freight, logistics, and English communication with global clients.  
+배터리 제조사 해외영업: 오더·운임·물류 조율 및 글로벌 고객 영어 커뮤니케이션.
+
 ---
 
 ## Projects · 프로젝트
+
+### Stroke Risk Prediction · 뇌졸중 위험 예측
+**Dec 2026** · [Repository](https://github.com/Seojeong2Kim/stroke-risk-prediction)
+- Machine-learning screening classification on the Kaggle Stroke Prediction Dataset (5,109 records; 249 stroke cases, 4.9% imbalanced data, with a BMI-missing indicator)
+- Extended my 2024 KICS paper workflow (Logistic Regression, Random Forest, XGBoost + undersampling) with class weighting, SMOTE comparison, threshold tuning, SHAP interpretation, and missed-patient error analysis
+- Best model: Logistic Regression (**Recall 0.787**, **ROC-AUC 0.847**), with age as the strongest predictor
+- 캐글 뇌졸중 데이터(5,109명) 기반 불균형 분류 모델 비교·임계값 조정·SHAP 해석·놓친 환자(거짓 음성) 오류 분석 수행.
+
+### Rehab Orthosis & Exoskeleton Industry & Research Trends · 재활 보조기·외골격 및 재활로봇 동향 분석
+**Dec 2026** · [Repository](https://github.com/Seojeong2Kim/rehab-orthosis-exoskeleton-trends)
+- Analyzed global market estimates (GM Insights, Future Market Insights), yearly OpenAlex publication trends, and 13 Korean orthosis/rehab-robot company locations (mapped down to district/neighborhood level)
+- Published bilingual (KO/EN) Tableau Public dashboards covering both orthosis/exoskeleton industry trends and **Rehab Robot Research 2** (global research trends, technology maturity, Korea vs. global comparison, and remaining challenges)
+- Tableau Public: [Orthosis & Exoskeleton Overview (KO)](https://public.tableau.com/views/_17973216295690/sheet5) · [(EN)](https://public.tableau.com/views/RehabOrthosisExoskeletonIndustryandResearchTrendsEN/sheet5) · [Rehab Robot Research 2 (KO)](https://public.tableau.com/views/2_17975531880110/2) · [(EN)](https://public.tableau.com/views/RehabRobotResearch2-GlobalTrendsMaturityandKoreavsGlobalComparison/Dashboard1)
+- 손목·발목·무릎 보조기 및 재활 외골격 산업·OpenAlex 논문 동향, 국내 기업 13곳 분포, 재활로봇 연구 2(세계 동향·도달 수준·국내외 비교·과제)를 한국어·영어 타블로 퍼블릭 대시보드로 공개 게시.
 
 ### Rose Morning — AI-enabled digital learning product
 - Public site: https://rose-morning-8c171.web.app
@@ -94,8 +108,6 @@ KICS Summer Conference 2024 (한국통신학회 하계종합학술발표회), Ju
 **On-campus work-study (Hannam)** · International Exchange Team · Global Business Department Office  
 한남대 교내 근로: 국제교류팀 · 글로벌비즈니스학과 사무실
 
-
-
 **Credentials** · OPIc IH (Sep 2026) · Secondary English Teacher Certificate Grade 2 (Feb 2026) · Computer Specialist Grade 2 (2020)
 
 ---
@@ -104,6 +116,7 @@ KICS Summer Conference 2024 (한국통신학회 하계종합학술발표회), Ju
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white)
 ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-FF6F00?style=flat&logo=scikitlearn&logoColor=white)
 ![AI](https://img.shields.io/badge/AI-412991?style=flat&logo=openai&logoColor=white)
 ![SEO](https://img.shields.io/badge/SEO-4285F4?style=flat&logo=google&logoColor=white)
